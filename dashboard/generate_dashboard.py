@@ -90,11 +90,18 @@ def counter_table(title, counter):
 def build_html(defects, m):
     status_rows = "\n".join(bar_row(s, m["by_status"].get(s, 0), m["total"])
                             for s in STATUS_ORDER)
+    def issue_cell(d):
+        num = (d.get("github_issue") or "").strip()
+        if num:
+            return (f'<td><a href="https://github.com/sinethembakhumalo33/'
+                    f'defect-management/issues/{html.escape(num)}">#{html.escape(num)}</a></td>')
+        return "<td>—</td>"
+
     defect_rows = "\n".join(
         "<tr>" + "".join(
             f"<td>{html.escape(d[col])}</td>"
             for col in ("defect_id", "title", "module", "severity", "priority", "status")
-        ) + "</tr>" for d in defects)
+        ) + issue_cell(d) + "</tr>" for d in defects)
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>EDHost Defect Dashboard</title>
@@ -130,7 +137,7 @@ def build_html(defects, m):
 {"".join(f"<tr><td>{html.escape(k)}</td><td>{v}</td></tr>" for k,v in sorted(m["tc_by_status"].items()))}
 </table>
 <h2>Defect register</h2>
-<table><tr><th>ID</th><th>Title</th><th>Module</th><th>Severity</th><th>Priority</th><th>Status</th></tr>
+<table><tr><th>ID</th><th>Title</th><th>Module</th><th>Severity</th><th>Priority</th><th>Status</th><th>GitHub Issue</th></tr>
 {defect_rows}</table>
 </body></html>"""
 
@@ -167,12 +174,20 @@ def build_md(defects, test_cases, m):
         "",
         "## Defects",
         "",
-        "| ID | Title | Module | Severity | Priority | Status |",
-        "|---|---|---|---|---|---|",
+        "| ID | Title | Module | Severity | Priority | Status | GitHub Issue |",
+        "|---|---|---|---|---|---|---|",
     ]
+
+    def md_issue(d):
+        num = (d.get("github_issue") or "").strip()
+        if num:
+            return (f"[#{num}](https://github.com/sinethembakhumalo33/"
+                    f"defect-management/issues/{num})")
+        return "—"
+
     lines += [
         f"| {d['defect_id']} | {d['title']} | {d['module']} | {d['severity']} "
-        f"| {d['priority']} | {d['status']} |" for d in defects
+        f"| {d['priority']} | {d['status']} | {md_issue(d)} |" for d in defects
     ]
     lines += [
         "",
