@@ -1,0 +1,7 @@
+DEF-006 Nested interactive elements (samples)
+
+<a id="modalConsumerLink" href="#" target="_blank" class="app-option"> <div class="app-icon"> <i class="fa fa-user"></i> </div> <h3>Consumer App</h3> <p>Order food from your favorite restaurants</p> <button class="download-btn">Download Now</button> </a>
+---
+<div class="signup-option" onclick="window.location.href='vendor-signup.html'"> <div class="signup-option-icon"> <i class="fas fa-store"></i> </div> <h3>Become a Vendor</h3> <p>Register your restaurant or food business</p> <ul class="signup-option-benefits"> <li><i class="fas fa-check"></i> Reach more customers</li> <li><i class="fas fa-check"></i> Easy order management</li> <li><i class="fas fa-check"></i> Secure payments</li> </ul> <button class="signup-option-btn">Sign Up as Vendor</button> <
+
+Actual: <button> nested inside <a> (app-option cards) and inside clickable <div> (signup-option cards).

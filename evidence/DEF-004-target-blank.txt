@@ -1,0 +1,10 @@
+DEF-004 target=_blank audit
+Total anchors=31 target_blank=10 without rel=7
+
+<a href="https://www.google.com/maps/dir/?api=1&destination=55+Richards+Dr,+Halfway+House,+Midrand+1685,+South+Africa" target="_blank" class="contact-card-value contact-card-link">
+<a href="https://apps.apple.com/za/app/mouthful-foods-consumer/id6760387096" target="_blank">
+<a href="https://play.google.com/store/apps/details?id=com.mouthfulfoods.consumer" target="_blank" class="playstore-link">
+<a href="privacy-policy.html" target="_blank">
+<a id="modalConsumerLink" href="#" target="_blank" class="app-option">
+<a id="modalDriverLink" href="#" target="_blank" class="app-option">
+<a href="https://wa.me/27672028183" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">

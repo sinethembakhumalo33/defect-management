@@ -1,0 +1,5 @@
+DEF-009 App-option card anchors
+<a id="modalConsumerLink" href="#" target="_blank" class="app-option">
+<a id="modalDriverLink" href="#" target="_blank" class="app-option">
+
+Actual: href='#' + target=_blank wrapping a <button>; behaviour exists only via JavaScript (app modal). Without JS these are dead links.

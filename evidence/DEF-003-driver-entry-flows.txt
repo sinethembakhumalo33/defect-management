@@ -1,0 +1,5 @@
+DEF-003 Driver entry flows (homepage)
+Signup-modal option onclick targets: ['vendor-signup.html', 'driver-final-agreements.html']
+Footer driver signup href present: True
+
+Actual: modal 'Sign Up as Driver' goes directly to driver-final-agreements.html, skipping driver-signup.html; footer link goes to driver-signup.html. Two inconsistent flows.

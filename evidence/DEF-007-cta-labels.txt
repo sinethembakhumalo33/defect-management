@@ -1,0 +1,5 @@
+DEF-007 Signup CTA labels
+Desktop CTA text: Partner (title='Become a Vendor or Driver')
+Mobile menu CTA text: Become a Vendor / Driver
+
+Same action (open signup modal), different labels per viewport. See evidence/02-signup-modal.png and evidence/05-mobile-menu.png.

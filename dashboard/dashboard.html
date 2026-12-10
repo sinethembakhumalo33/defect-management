@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>EDHost Defect Dashboard</title>
+<style>
+ body{font-family:system-ui,Arial,sans-serif;margin:2rem;color:#222}
+ h1{font-size:1.5rem} h2{font-size:1.15rem;margin-top:2rem}
+ .cards{display:flex;gap:1rem;flex-wrap:wrap}
+ .card{border:1px solid #ccc;border-radius:8px;padding:1rem;min-width:150px}
+ .card .n{font-size:1.8rem;font-weight:700} .card .l{color:#555}
+ table{border-collapse:collapse;margin:.5rem 0 1rem}
+ th,td{border:1px solid #ddd;padding:.35rem .6rem;text-align:left}
+ th{background:#f4f4f4} .barcell{width:280px}
+ .bar{background:#3b82f6;height:14px;min-width:2px}
+</style></head><body>
+<h1>EDHost Defect Dashboard</h1>
+<p>As of 2026-12-10 · Source: registers/defects.csv + registers/test-cases.csv</p>
+<div class="cards">
+ <div class="card"><div class="n">9</div><div class="l">Total defects</div></div>
+ <div class="card"><div class="n">9</div><div class="l">Open</div></div>
+ <div class="card"><div class="n">0</div><div class="l">Closed</div></div>
+ <div class="card"><div class="n">0.0%</div><div class="l">Resolution rate</div></div>
+ <div class="card"><div class="n">0/1</div><div class="l">Critical / High</div></div>
+ <div class="card"><div class="n">0</div><div class="l">Reopened defects</div></div>
+</div>
+<h2>By severity</h2><table><tr><th>Severity</th><th></th><th>Count</th></tr><tr><td>Critical</td><td class="barcell"><div class="bar" style="width:0.0%"></div></td><td>0</td></tr>
+<tr><td>High</td><td class="barcell"><div class="bar" style="width:11.1%"></div></td><td>1</td></tr>
+<tr><td>Medium</td><td class="barcell"><div class="bar" style="width:22.2%"></div></td><td>2</td></tr>
+<tr><td>Low</td><td class="barcell"><div class="bar" style="width:66.7%"></div></td><td>6</td></tr></table>
+<h2>By status</h2><table><tr><th>Status</th><th></th><th>Count</th></tr><tr><td>Open</td><td class="barcell"><div class="bar" style="width:100.0%"></div></td><td>9</td></tr>
+<tr><td>To Do</td><td class="barcell"><div class="bar" style="width:0.0%"></div></td><td>0</td></tr>
+<tr><td>In Progress</td><td class="barcell"><div class="bar" style="width:0.0%"></div></td><td>0</td></tr>
+<tr><td>Fixed</td><td class="barcell"><div class="bar" style="width:0.0%"></div></td><td>0</td></tr>
+<tr><td>Ready for Retesting</td><td class="barcell"><div class="bar" style="width:0.0%"></div></td><td>0</td></tr>
+<tr><td>Reopened</td><td class="barcell"><div class="bar" style="width:0.0%"></div></td><td>0</td></tr>
+<tr><td>Closed</td><td class="barcell"><div class="bar" style="width:0.0%"></div></td><td>0</td></tr></table>
+<h3>By application</h3><table><tr><th>By application</th><th></th><th>Count</th></tr><tr><td>Mouthful Foods Website</td><td class="barcell"><div class="bar" style="width:100.0%"></div></td><td>9</td></tr></table>
+<h3>By module</h3><table><tr><th>By module</th><th></th><th>Count</th></tr><tr><td>Modals</td><td class="barcell"><div class="bar" style="width:100.0%"></div></td><td>2</td></tr>
+<tr><td>Review Form</td><td class="barcell"><div class="bar" style="width:50.0%"></div></td><td>1</td></tr>
+<tr><td>Driver Signup</td><td class="barcell"><div class="bar" style="width:50.0%"></div></td><td>1</td></tr>
+<tr><td>Signup Modal</td><td class="barcell"><div class="bar" style="width:50.0%"></div></td><td>1</td></tr>
+<tr><td>Global Links</td><td class="barcell"><div class="bar" style="width:50.0%"></div></td><td>1</td></tr>
+<tr><td>Navigation</td><td class="barcell"><div class="bar" style="width:50.0%"></div></td><td>1</td></tr>
+<tr><td>Header</td><td class="barcell"><div class="bar" style="width:50.0%"></div></td><td>1</td></tr>
+<tr><td>Global Headers</td><td class="barcell"><div class="bar" style="width:50.0%"></div></td><td>1</td></tr></table>
+<h2>Test cases</h2>
+<p>Total test cases: <strong>20</strong> · Average age of open defects:
+<strong>0.0 days</strong></p>
+<table><tr><th>Test-case status</th><th>Count</th></tr>
+<tr><td>Blocked</td><td>1</td></tr><tr><td>Blocked - URL to confirm</td><td>3</td></tr><tr><td>Blocked - access to confirm</td><td>3</td></tr><tr><td>Failed</td><td>3</td></tr><tr><td>Passed</td><td>10</td></tr>
+</table>
+<h2>Defect register</h2>
+<table><tr><th>ID</th><th>Title</th><th>Module</th><th>Severity</th><th>Priority</th><th>Status</th></tr>
+<tr><td>DEF-001</td><td>Star rating values submitted with mojibake encoding</td><td>Review Form</td><td>Medium</td><td>Medium</td><td>Open</td></tr>
+<tr><td>DEF-002</td><td>Driver agreement button bypasses required-field validation</td><td>Driver Signup</td><td>High</td><td>High</td><td>Open</td></tr>
+<tr><td>DEF-003</td><td>Driver signup has two inconsistent entry flows</td><td>Signup Modal</td><td>Medium</td><td>High</td><td>Open</td></tr>
+<tr><td>DEF-004</td><td>Links opening new tabs lack rel=noopener protection</td><td>Global Links</td><td>Low</td><td>Medium</td><td>Open</td></tr>
+<tr><td>DEF-005</td><td>Navigation anchors do not update the URL hash</td><td>Navigation</td><td>Low</td><td>Low</td><td>Open</td></tr>
+<tr><td>DEF-006</td><td>Interactive elements nested invalidly in modal cards</td><td>Modals</td><td>Low</td><td>Medium</td><td>Open</td></tr>
+<tr><td>DEF-007</td><td>Signup call-to-action label differs between desktop and mobile</td><td>Header</td><td>Low</td><td>Low</td><td>Open</td></tr>
+<tr><td>DEF-008</td><td>HTTP Content-Type header lacks charset</td><td>Global Headers</td><td>Low</td><td>Low</td><td>Open</td></tr>
+<tr><td>DEF-009</td><td>App-option cards depend entirely on JavaScript with href=# fallback</td><td>Modals</td><td>Low</td><td>Low</td><td>Open</td></tr></table>
+</body></html>

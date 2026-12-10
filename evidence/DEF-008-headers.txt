@@ -1,0 +1,7 @@
+DEF-008 HTTP headers (GET https://mouthfulfoods.com/)
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Content-Type: text/html
+
+Actual: Content-Type has no charset parameter; page relies on <meta charset=utf-8> only.

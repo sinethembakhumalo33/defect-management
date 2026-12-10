@@ -1,0 +1,9 @@
+DEF-001 Star rating values (mouthfulfoods.com homepage, review_form)
+  value='Ã¢Â\xadÂ\x90Ã¢Â\xadÂ\x90Ã¢Â\xadÂ\x90Ã¢Â\xadÂ\x90Ã¢Â\xadÂ\x90 (5/5)'
+  value='Ã¢Â\xadÂ\x90Ã¢Â\xadÂ\x90Ã¢Â\xadÂ\x90Ã¢Â\xadÂ\x90 (4/5)'
+  value='Ã¢Â\xadÂ\x90Ã¢Â\xadÂ\x90Ã¢Â\xadÂ\x90 (3/5)'
+  value='Ã¢Â\xadÂ\x90Ã¢Â\xadÂ\x90 (2/5)'
+  value='Ã¢Â\xadÂ\x90 (1/5)'
+
+Expected: clean star characters or numeric rating.
+Actual: double-encoded mojibake submitted with the review payload.

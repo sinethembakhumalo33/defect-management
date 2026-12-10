@@ -1,0 +1,8 @@
+DEF-002 Driver agreement button (driver-signup.html)
+Required attributes on page: 26
+checkValidity present: False
+
+Button markup:
+<button type="button" class="btn-submit modern-btn" id="agreementBtn" onclick="(function(){ var params = new URLSearchParams(); var fn = document.getElementById('firstName'); var ln = document.getElementById('lastName'); var em = document.getElementById('email'); var ph = document.getElementById('phone'); var form = document.getElementById('driverSignupForm'); var did = form ? form.getAttribute('data-driver-id') : ''; if(fn && fn.value) params.set('firstName', fn.value); if(ln && ln.value) params.set('lastName', ln.value); if(em && em.value) params.set('email', em.value); if(ph && ph.value) params.set('phone', ph.value); if(did) params.set('driverId', did); window.location.href = 'driver-final-agreements.html' + (params.toString() ? '?' + params.toString() : ''); })()">
+
+Actual: type=button + inline onclick navigates to driver-final-agreements.html without checkValidity(); required-field validation is bypassed.

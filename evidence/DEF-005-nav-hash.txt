@@ -1,0 +1,4 @@
+DEF-005 Nav anchor URL hash
+Observed during Playwright automation (Chromium): clicking the #about nav anchor smooth-scrolls to the section but page.url remains 'https://mouthfulfoods.com/' with no '#about' hash.
+Expected: URL updates to https://mouthfulfoods.com/#about (deep-linkable, Back-button friendly).
+Reproduction: click About in the header navigation.
